@@ -1,2 +1,1 @@
-Welcome to the Gestionador-de-Apuestas-Deportes wiki!
-nhgfhf
+Welcome to the Gestionador-de-Apuestas-Deportes 
