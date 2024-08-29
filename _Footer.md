@@ -26,7 +26,7 @@ Clonar el Repositorio:
 
 bash
 Copiar código
-git clone https://github.com/usuario/gestionador-apuestas-deportivas.git
+https://github.com/juandax777/Gestionador-de-Apuestas-Deportes.git
 Instalar Dependencias:
 
 
