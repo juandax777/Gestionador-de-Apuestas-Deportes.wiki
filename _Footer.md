@@ -16,10 +16,10 @@ Seguridad y Autenticación: Mecanismos de autenticación segura para proteger la
 Integración con API: Capacidad para integrarse con API de terceros para obtener datos en tiempo real sobre eventos deportivos, resultados y cuotas.
 
 Tecnologías Utilizadas
-Frontend: React, Vue.js, o Angular (según la elección del equipo de desarrollo).
-Backend: Node.js con Express, o Python con Django/Flask.
-Base de Datos: PostgreSQL, MongoDB, o MySQL.
-Autenticación: JWT (JSON Web Tokens) o OAuth.
+Frontend: (según la elección del equipo de desarrollo).
+Backend: Spring Boot.
+Base de Datos: .
+
 API de Datos: Integración con servicios de datos deportivos como OddsAPI o Sportradar.
 Instalación y Configuración
 Clonar el Repositorio:
@@ -38,9 +38,9 @@ bash
 Copiar código
 npm start
 Para el backend:
-bash
+java
 Copiar código
-npm start
+
 Contribuciones
 ¡Las contribuciones son bienvenidas! Si deseas contribuir al proyecto, por favor revisa nuestro [guía de contribuciones](https://github.com/juandax777/Gestionador-de-Apuestas-Deportes/wiki/CONTRIBUTING.md) y código de conducta. Asegúrate de crear un fork del repositorio y enviar una solicitud de extracción (pull request) con tus cambios.
 
