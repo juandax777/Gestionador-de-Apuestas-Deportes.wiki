@@ -2,6 +2,7 @@
 
 ## Descripción del Proyecto
 El proyecto "Gestión de Apuestas Deportivas" es una solución integral para el manejo, seguimiento y análisis de apuestas en eventos deportivos. Este sistema está diseñado para facilitar a los usuarios la administración de sus apuestas, incluyendo la realización de apuestas, la gestión de resultados.
+
 ##Autores
 Desarrollador 1:Juan David Rozo Fernandez Rol en el proyecto, "Jefe de Ingeniería de Desarrollos"
 
