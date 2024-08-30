@@ -22,13 +22,12 @@ Seguridad y Autenticación: Mecanismos de autenticación segura para proteger la
 Integración con API: Capacidad para integrarse con API de terceros para obtener datos en tiempo real sobre eventos deportivos, resultados y cuotas.
 
 Tecnologías Utilizadas
-Frontend: (según la elección del equipo de desarrollo).
+Frontend: JSP, HTML, CSS.
 
-Backend: Spring Boot.
+Backend: Spring Boot, Java.
 
-Base de Datos: .
+Base de Datos: PostgreSQL.
 
-API de Datos: Integración con servicios de datos deportivos como OddsAPI o Sportradar.
 Instalación y Configuración
 Clonar el Repositorio:
 bash
@@ -41,13 +40,12 @@ Crear un archivo .env en la raíz del proyecto y configurar las variables de ent
 Iniciar la Aplicación:
 
 Para el frontend:
-html, css, jsp
+web
 
-Copiar código
-npm start
+
 
 Para el backend:
-java
+intellij
 Copiar código
 
 Contribuciones
