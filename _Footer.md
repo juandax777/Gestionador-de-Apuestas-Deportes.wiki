@@ -5,6 +5,8 @@ El proyecto "Gestión de Apuestas Deportivas" es una solución integral para el 
 
 ##Autores
 
+
+
 Desarrollador 1:Juan David Rozo Fernandez Rol en el proyecto, "Jefe de Ingeniería de Desarrollos"
 
 Desarrollador 1:Johan Sebastián Vargas Giraldo Rol en el proyecto, 
