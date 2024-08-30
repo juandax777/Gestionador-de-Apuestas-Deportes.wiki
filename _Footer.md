@@ -34,8 +34,8 @@ Clonar el Repositorio:
 bash
 Copiar código
 https://github.com/juandax777/Gestionador-de-Apuestas-Deportes.git
-Instalar Dependencias:
 
+Instalar Dependencias:
 
 Crear un archivo .env en la raíz del proyecto y configurar las variables de entorno necesarias, incluyendo credenciales de base de datos y claves de API.
 Iniciar la Aplicación:
