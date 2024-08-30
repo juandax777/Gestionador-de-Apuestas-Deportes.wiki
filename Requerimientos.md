@@ -1,7 +1,7 @@
 # Requerimientos Funcionales
 Registro y Autenticación de Usuarios
 
-## Registro de nuevos usuarios:.
+Registro de nuevos usuarios:.
 Inicio de sesión y cierre de sesión.
 Recuperación de contraseña.
 Gestión de Usuarios
