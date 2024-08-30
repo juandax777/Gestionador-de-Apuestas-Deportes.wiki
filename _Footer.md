@@ -12,7 +12,7 @@ Desarrollador 1:Johan Sebastián Vargas Giraldo Rol en el proyecto,
 
 ## Descripcion con Funcionalidades
 
-Interfaz de Usuario Amigable: Una interfaz intuitiva que permite a los usuarios realizar apuestas de manera sencilla, revisar su historial y consultar estadísticas relevantes.
+Interfaz de Usuario Amigable: Una interfaz intuitiva que permite a los usuarios realizar apuestas de manera sencilla, revisar su historial .
 
 Gestión de Eventos Deportivos: Soporte para múltiples deportes y eventos, con la capacidad de añadir, actualizar y eliminar eventos deportivos y sus respectivos mercados de apuestas.
 
