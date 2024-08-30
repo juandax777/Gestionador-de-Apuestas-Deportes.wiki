@@ -40,9 +40,11 @@ Crear un archivo .env en la raíz del proyecto y configurar las variables de ent
 Iniciar la Aplicación:
 
 Para el frontend:
-bash
+html, css, jsp
+
 Copiar código
 npm start
+
 Para el backend:
 java
 Copiar código
