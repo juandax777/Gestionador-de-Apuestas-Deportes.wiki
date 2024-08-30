@@ -6,7 +6,6 @@ El proyecto "Gestión de Apuestas Deportivas" es una solución integral para el 
 **Autores**
 
 
-
 Desarrollador 1:Juan David Rozo Fernandez Rol en el proyecto, "Jefe de Ingeniería de Desarrollos"
 
 Desarrollador 1:Johan Sebastián Vargas Giraldo Rol en el proyecto, 
@@ -19,7 +18,7 @@ Gestión de Eventos Deportivos: Soporte para múltiples deportes y eventos, con 
 
 Cálculo Automático de Resultados: Funcionalidad para calcular automáticamente los resultados de las apuestas y actualizar los balances de los usuarios en función de los resultados de los eventos.
 
-Análisis de Rendimiento: Herramientas para analizar el rendimiento de las apuestas, incluyendo gráficos y estadísticas sobre ganancias, pérdidas y tendencias de apuesta.
+Análisis de Rendimiento: Herramientas para analizar el rendimiento de las apuestas, incluyendo estadísticas sobre ganancias, pérdidas y tendencias de apuesta.
 
 Seguridad y Autenticación: Mecanismos de autenticación segura para proteger la información del usuario y garantizar que solo usuarios autorizados puedan acceder a funciones críticas.
 
