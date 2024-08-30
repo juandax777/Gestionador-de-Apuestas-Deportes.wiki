@@ -1,8 +1,14 @@
 ### Gestión de Apuestas Deportivas
+
 ## Descripción del Proyecto
 El proyecto "Gestión de Apuestas Deportivas" es una solución integral para el manejo, seguimiento y análisis de apuestas en eventos deportivos. Este sistema está diseñado para facilitar a los usuarios la administración de sus apuestas, incluyendo la realización de apuestas, la gestión de resultados, y la evaluación de rendimiento a lo largo del tiempo.
 
-## Características Clave
+##Autores
+Desarrolador 1:juan david rozo Fernandez
+Desarrolador 1:Johan Sebastian Vargas Giraldo
+
+## Descripcion con Funcionalidades
+
 Interfaz de Usuario Amigable: Una interfaz intuitiva que permite a los usuarios realizar apuestas de manera sencilla, revisar su historial y consultar estadísticas relevantes.
 
 Gestión de Eventos Deportivos: Soporte para múltiples deportes y eventos, con la capacidad de añadir, actualizar y eliminar eventos deportivos y sus respectivos mercados de apuestas.
@@ -48,4 +54,4 @@ Licencia
 Este proyecto está licenciado bajo la Licencia MIT. Consulta el archivo LICENSE para más detalles.
 
 Contacto
-Para preguntas o más información, por favor contacta a nombre@dominio.com o abre un [issue](https://github.com/usuario/gestionador-apuestas-deportivas/issues) en el repositorio de GitHub.
+Para preguntas o más información, por favor contacta a jrozof@ucentral.edu.co o a jvargasg8@ucentral.edu.co
