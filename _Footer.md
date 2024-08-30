@@ -23,13 +23,14 @@ Integración con API: Capacidad para integrarse con API de terceros para obtener
 
 Tecnologías Utilizadas
 Frontend: (según la elección del equipo de desarrollo).
+
 Backend: Spring Boot.
+
 Base de Datos: .
 
 API de Datos: Integración con servicios de datos deportivos como OddsAPI o Sportradar.
 Instalación y Configuración
 Clonar el Repositorio:
-
 bash
 Copiar código
 https://github.com/juandax777/Gestionador-de-Apuestas-Deportes.git
