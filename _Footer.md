@@ -1,7 +1,7 @@
 ### Gestión de Apuestas Deportivas
 
 ## Descripción del Proyecto
-El proyecto "Gestión de Apuestas Deportivas" es una solución integral para el manejo, seguimiento y análisis de apuestas en eventos deportivos. Este sistema está diseñado para facilitar a los usuarios la administración de sus apuestas, incluyendo la realización de apuestas, la gestión de resultados.
+El proyecto "Gestión de Apuestas Deportivas" es una solución integral para el manejo, seguimiento y análisis de apuestas en eventos deportivos. Este sistema está diseñado para facilitar a los usuarios la administración de sus apuestas, incluyendo la realización de apuestas, la gestión de resultados, manejo de las cuotas y observación de estadísticas de los equipos.
 
 **Autores**
 
