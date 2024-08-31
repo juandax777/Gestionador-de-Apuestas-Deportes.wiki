@@ -1,61 +1,18 @@
 ### Gestión de Apuestas Deportivas
 
+## Integrantes
+
+| Nombre                             | Correo                            | Rol                                |
+|------------------------------------|-----------------------------------|------------------------------------|
+| Juan David Rozo Fernández          | jrozof@ucentral.edu.co            | Jefe de Ingeniería de Desarrollos  |
+| Johan Sebastián Vargas Giraldo     | jvargasg8@ucentral.edu.co         | Desarrollador                      |
+
 ## Descripción del Proyecto
-El proyecto "Gestión de Apuestas Deportivas" es una solución integral para el manejo, seguimiento y análisis de apuestas en eventos deportivos. Este sistema está diseñado para facilitar a los usuarios la administración de sus apuestas, incluyendo la realización de apuestas, la gestión de resultados, manejo de las cuotas y observación de estadísticas de los equipos.
 
-**Autores**
+El proyecto **"Gestión de Apuestas Deportivas"** es una plataforma completa y avanzada destinada a la administración eficiente de apuestas en eventos deportivos. Este software está diseñado para satisfacer las necesidades tanto de apostadores individuales como de operadores de apuestas, proporcionando una plataforma integral para la gestión, seguimiento y análisis de apuestas.
 
+El sistema facilita la realización de apuestas de manera segura y ordenada, permitiendo a los usuarios seleccionar entre una amplia variedad de eventos deportivos. Además, el software ofrece herramientas para manejar de manera eficiente los resultados de las apuestas, calcular las ganancias y pérdidas, y mantener actualizados los balances de los usuarios en función de los resultados obtenidos.
 
-Desarrollador 1:Juan David Rozo Fernandez Rol en el proyecto, "Jefe de Ingeniería de Desarrollos"
+La plataforma también incluye funcionalidades para gestionar las cuotas de las apuestas, ofreciendo a los usuarios la posibilidad de realizar apuestas con información precisa y actualizada. Además, se proporcionan estadísticas detalladas sobre el rendimiento de los equipos y las tendencias de apuestas, lo que permite a los usuarios tomar decisiones informadas.
 
-Desarrollador 1:Johan Sebastián Vargas Giraldo Rol en el proyecto, 
-
-## Descripcion con Funcionalidades
-
-Interfaz de Usuario Amigable: Una interfaz intuitiva que permite a los usuarios realizar apuestas de manera sencilla, revisar su historial .
-
-Gestión de Eventos Deportivos: Soporte para múltiples deportes y eventos, con la capacidad de añadir, actualizar y eliminar eventos deportivos y sus respectivos mercados de apuestas.
-
-Cálculo Automático de Resultados: Funcionalidad para calcular automáticamente los resultados de las apuestas y actualizar los balances de los usuarios en función de los resultados de los eventos.
-
-Análisis de Rendimiento: Herramientas para analizar el rendimiento de las apuestas, incluyendo estadísticas sobre ganancias, pérdidas y tendencias de apuesta.
-
-Seguridad y Autenticación: Mecanismos de autenticación segura para proteger la información del usuario y garantizar que solo usuarios autorizados puedan acceder a funciones críticas.
-
-Integración con API: Capacidad para integrarse con API de terceros para obtener datos en tiempo real sobre eventos deportivos, resultados y cuotas.
-
-Tecnologías Utilizadas
-Frontend: JSP, HTML, CSS.
-
-Backend: Spring Boot, Java.
-
-Base de Datos: PostgreSQL.
-
-Instalación y Configuración
-Clonar el Repositorio:
-bash
-Copiar código
-https://github.com/juandax777/Gestionador-de-Apuestas-Deportes.git
-
-Instalar Dependencias:
-
-Crear un archivo .env en la raíz del proyecto y configurar las variables de entorno necesarias, incluyendo credenciales de base de datos y claves de API.
-Iniciar la Aplicación:
-
-Para el frontend:
-web
-
-
-
-Para el backend:
-intellij
-Copiar código
-
-Contribuciones
-¡Las contribuciones son bienvenidas! Si deseas contribuir al proyecto, por favor revisa nuestro [guía de contribuciones](https://github.com/juandax777/Gestionador-de-Apuestas-Deportes/wiki/CONTRIBUTING.md) y código de conducta. Asegúrate de crear un fork del repositorio y enviar una solicitud de extracción (pull request) con tus cambios.
-
-Licencia
-Este proyecto está licenciado bajo la Licencia MIT. Consulta el archivo LICENSE para más detalles.
-
-Contacto
-Para preguntas o más información, por favor contacta a jrozof@ucentral.edu.co o a jvargasg8@ucentral.edu.co
+En resumen, el **"Gestión de Apuestas Deportivas"** es una plataforma integral que facilita el manejo de todo el ciclo de vida de una apuesta, desde la realización hasta el cálculo de resultados, garantizando seguridad, precisión y una experiencia de usuario superior.
