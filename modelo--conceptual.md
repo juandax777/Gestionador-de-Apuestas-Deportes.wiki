@@ -1,0 +1,1 @@
+![](C:\Users\Hp\Downloads\Diagrama ER de DBMS (notación UML).png)
