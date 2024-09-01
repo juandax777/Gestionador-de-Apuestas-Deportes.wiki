@@ -1,1 +1,1 @@
-[imagen del modelo conceptual(![](C:\Users\Hp\Downloads\Diagrama ER de DBMS (notación UML).png))
+[imagen del modelo conceptual([![](C:\Users\Hp\Downloads\Diagrama ER de DBMS (notación UML).png)](https://mail.google.com/mail/u/0/?ui=2&ik=9097165ca5&attid=0.1&permmsgid=msg-a:r-3384178437785458684&th=191af85882e2cd10&view=fimg&disp=thd&attbid=ANGjdJ9rPgF8I8T_BSF0ystnxsrJhsZgKLwv-hPS1zLjCU5qZJR-QupRQNT1o5wP1tVuV3NPKnuQcaTe7t1ksBxF04KfINhktN3M9xoTvdbrrAIJ1zQq8zAF1E3TCTM&ats=2524608000000&sz=w1366-h607))
