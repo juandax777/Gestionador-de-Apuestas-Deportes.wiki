@@ -20,8 +20,8 @@ El sistema **"Gestión de Apuestas Deportivas"** es una plataforma integral que 
 - **Estadísticas y Análisis:** La plataforma ofrece herramientas de análisis para que los usuarios puedan revisar su rendimiento a lo largo del tiempo. Esto incluye estadísticas sobre ganancias, pérdidas, y tendencias en sus apuestas, ayudándoles a tomar decisiones más informadas en el futuro.
 
 ## Gestión de Cuotas y Mercados
-- **Administración de Cuotas:** Los administradores de la plataforma pueden gestionar y actualizar las cuotas para diferentes eventos y mercados de apuestas. Esto asegura que las cuotas reflejen las probabilidades actuales y las condiciones del mercado.
-- **Gestión de Mercados de Apuestas:** La plataforma permite agregar, modificar o eliminar mercados de apuestas para cada evento deportivo, ofreciendo flexibilidad en la oferta de apuestas disponibles para los usuarios.
+- **Administración de Cuotas:** Los administradores de la plataforma pueden gestionar y actualizar las cuotas para diferentes eventos y. Esto asegura que las cuotas reflejen las probabilidades actuales .
+
 
 ## Seguridad y Mantenimiento de la Plataforma
 - **Protección de Datos:** Se implementan medidas de seguridad avanzadas para proteger la información personal y financiera de los usuarios. Esto incluye encriptación de datos, autenticación de dos factores y monitoreo continuo de actividades sospechosas.
