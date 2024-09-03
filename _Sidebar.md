@@ -1,4 +1,4 @@
 # Modelo Conceptual
 
-- [Enunciado del proyecto](Modelo-Conceptual/Enunciado-del-proyecto)
+- [Enunciado del proyecto](Diagrama)
 - [Modelo Conceptual](Modelo-Conceptual/Modelo-Conceptual)
