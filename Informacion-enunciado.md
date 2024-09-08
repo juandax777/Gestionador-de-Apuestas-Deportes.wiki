@@ -1,28 +1,30 @@
 ## Funcionamiento de la Plataforma
 
-El sistema **"Gestión de Apuestas Deportivas"** es una plataforma integral que permite a los usuarios gestionar sus apuestas en eventos deportivos de manera eficiente y segura. A continuación, se describen las funcionalidades principales del sistema:
+El sistema "Gestión de Apuestas Deportivas" es una plataforma integral que permite a los usuarios gestionar sus apuestas en eventos deportivos de manera eficiente y segura. A continuación, se describen las funcionalidades principales del sistema:
 
-## Gestión de Usuarios
-- **Registro de Usuarios:** Los usuarios pueden crear una cuenta en la plataforma proporcionando sus datos personales, como nombre, correo electrónico y contraseña. Este proceso de registro asegura que cada usuario tenga un perfil único para gestionar sus apuestas.
-- **Iniciar Sesión y Autenticación Segura:** Los usuarios registrados pueden iniciar sesión en la plataforma utilizando su correo electrónico y contraseña. La autenticación segura garantiza que solo los usuarios autorizados puedan acceder a sus cuentas y realizar apuestas.
+### Gestión de Usuarios
+- **Registro de Usuarios**: Los usuarios pueden crear una cuenta en la plataforma proporcionando sus datos personales, como nombre, correo electrónico y contraseña. Este proceso de registro asegura que cada usuario tenga un perfil único para gestionar sus apuestas.
+- **Iniciar Sesión y Autenticación Segura**: Los usuarios registrados pueden iniciar sesión en la plataforma utilizando su correo electrónico y contraseña. La autenticación segura garantiza que solo los usuarios autorizados puedan acceder a sus cuentas y realizar apuestas.
 
-## Realización de Apuestas
-- **Selección de Eventos Deportivos:** Los usuarios pueden explorar una amplia variedad de eventos deportivos disponibles en la plataforma. Estos eventos pueden abarcar diferentes deportes y ligas, y los usuarios pueden seleccionar en cuál desean apostar.
-- **Configuración de Apuestas:** Una vez seleccionado el evento, los usuarios pueden configurar su apuesta eligiendo entre diferentes mercados de apuestas. Esto incluye seleccionar el tipo de apuesta, como ganador del partido, número de goles, o cualquier otra opción disponible, y establecer la cantidad de dinero que desean apostar.
-- **Confirmación y Registro de Apuestas:** Después de configurar la apuesta, el usuario debe confirmar la transacción. La apuesta se registra en el sistema y se asocia con el perfil del usuario, permitiéndole hacer seguimiento de su progreso.
+### Ingreso de Saldo
+- **Selección de Banco y Monto**: Los usuarios pueden ingresar saldo a su cuenta seleccionando una entidad bancaria de una lista de bancos disponibles. Tras elegir el banco, el usuario debe introducir el monto que desea depositar. 
+- **Confirmación del Depósito**: Una vez ingresados los datos, el usuario confirma la transacción, y el saldo se actualiza en su perfil, permitiendo utilizarlo para realizar apuestas.
 
-## Gestión de Resultados y Cuotas
-- **Actualización de Resultados:** La plataforma se integra con APIs de terceros para obtener en tiempo real los resultados de los eventos deportivos. Esto permite actualizar automáticamente las apuestas y calcular los resultados basados en el desempeño real de los equipos o jugadores.
-- **Cálculo Automático de Ganancias:** El sistema calcula automáticamente las ganancias o pérdidas de cada apuesta en función de las cuotas establecidas y los resultados del evento. Estas ganancias se suman o restan del balance del usuario.
+### Realización de Apuestas
+- **Selección de Eventos Deportivos**: Los usuarios pueden explorar una amplia variedad de eventos deportivos disponibles en la plataforma. Estos eventos pueden abarcar diferentes deportes y ligas, y los usuarios pueden seleccionar en cuál desean apostar.
+- **Configuración de Apuestas**: Una vez seleccionado el evento, los usuarios pueden configurar su apuesta eligiendo entre diferentes mercados de apuestas. Esto incluye seleccionar el tipo de apuesta, como ganador del partido, número de goles, o cualquier otra opción disponible, y establecer la cantidad de dinero que desean apostar.
+- **Confirmación y Registro de Apuestas**: Después de configurar la apuesta, el usuario debe confirmar la transacción. La apuesta se registra en el sistema y se asocia con el perfil del usuario, permitiéndole hacer seguimiento de su progreso.
 
-## Análisis de Apuestas y Estadísticas
-- **Historial de Apuestas:** Los usuarios pueden acceder a un historial detallado de todas las apuestas realizadas, incluyendo información sobre los eventos, los montos apostados, las cuotas y los resultados finales.
-- **Estadísticas y Análisis:** La plataforma ofrece herramientas para que los usuarios puedan revisar el rendimiento a lo largo del tiempo de los equipos. Esto incluye estadísticas sobre resultados, tiros, entre otras, ayudándoles a tomar decisiones más informadas en el futuro.
+### Gestión de Resultados y Cuotas
+- **Actualización de Resultados**: La plataforma se integra con APIs de terceros para obtener en tiempo real los resultados de los eventos deportivos. Esto permite actualizar automáticamente las apuestas y calcular los resultados basados en el desempeño real de los equipos o jugadores.
+- **Cálculo Automático de Ganancias**: El sistema calcula automáticamente las ganancias o pérdidas de cada apuesta en función de las cuotas establecidas y los resultados del evento. Estas ganancias se suman o restan del balance del usuario.
 
-## Gestión de Cuotas 
-- **Administración de Cuotas:** Los administradores de la plataforma pueden gestionar y actualizar las cuotas para diferentes eventos y. Esto asegura que las cuotas reflejen las probabilidades actuales .
+### Análisis de Apuestas y Estadísticas
+- **Historial de Apuestas**: Los usuarios pueden acceder a un historial detallado de todas las apuestas realizadas, incluyendo información sobre los eventos, los montos apostados, las cuotas y los resultados finales.
+- **Estadísticas y Análisis**: La plataforma ofrece herramientas para que los usuarios puedan revisar el rendimiento a lo largo del tiempo de los equipos. Esto incluye estadísticas sobre resultados, tiros, entre otras, ayudándoles a tomar decisiones más informadas en el futuro.
 
+### Gestión de Cuotas
+- **Administración de Cuotas**: Los administradores de la plataforma pueden gestionar y actualizar las cuotas para diferentes eventos y mercados. Esto asegura que las cuotas reflejen las probabilidades actuales.
 
-## Seguridad 
-- **Protección de Datos:** Se implementan medidas de seguridad avanzadas para proteger la información personal y financiera de los usuarios. Esto incluye encriptación de datos, autenticación de dos factores y monitoreo continuo de actividades sospechosas.
--
+### Seguridad
+- **Protección de Datos**: Se implementan medidas de seguridad avanzadas para proteger la información personal y financiera de los usuarios. Esto incluye encriptación de datos, autenticación de dos factores y monitoreo continuo de actividades sospechosas.
