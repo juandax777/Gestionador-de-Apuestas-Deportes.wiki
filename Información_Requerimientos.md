@@ -1,14 +1,14 @@
 | **Código** | **Descripción** | **Rol** | **Usuario Funcional** |
 |------------|-----------------|---------|-----------------------|
 | **RQ-01**  | El sistema debe permitir a los usuarios registrarse proporcionando nombre, correo electrónico y contraseña, garantizando que el correo electrónico sea único por usuario. | @ | Usuario |
-| **RQ-02**  | Los usuarios registrados deben poder iniciar sesión en la plataforma utilizando su correo electrónico y contraseña, con autenticación segura y cifrado de contraseñas. | @A | Usuario |
+| **RQ-02**  | Los usuarios registrados deben poder iniciar sesión en la plataforma utilizando su correo electrónico y contraseña, con autenticación segura y cifrado de contraseñas. | @ | Usuario |
 | **RQ-03**  | El sistema debe permitir a los usuarios recuperar su contraseña en caso de olvido, utilizando su correo electrónico . | @ | Usuario |
 | **RQ-04**  | Los usuarios deben poder ingresar saldo seleccionando un banco de una lista disponible e introduciendo el monto deseado. | @ | Usuario |
 | **RQ-05**  | Después de ingresar el monto, el sistema debe confirmar la transacción y actualizar el saldo en la cuenta del usuario. | @ | Usuario |
 | **RQ-06**  | Los usuarios deben tener acceso a un historial detallado de todas las transacciones de saldo realizadas. | @ | Usuario |
 | **RQ-07**  | El sistema debe mostrar una lista de eventos deportivos, permitiendo a los usuarios navegar y seleccionar eventos por equipos, ligas y horarios. | @ | Usuario |
 | **RQ-08**  | Los usuarios deben poder configurar sus apuestas seleccionando el tipo de apuesta (ganador del partido, número de goles, etc.) y el monto a apostar. | @ | Usuario |
-| **RQ-09**  | El sistema debe solicitar confirmación de la apuesta antes de registrarla en el perfil del usuario. | @Usuario | Usuario |
+| **RQ-09**  | El sistema debe solicitar confirmación de la apuesta antes de registrarla en el perfil del usuario. | @ | Usuario |
 | **RQ-10**  | Las apuestas confirmadas deben quedar registradas en el perfil del usuario, permitiendo el seguimiento de su progreso. | @ | Usuario |
 | **RQ-11**  | La plataforma debe mostrar o dejar evidenciar el resultado del partido para poder pasar al estado de ,la apuesta con el fin de saber si la apuesta fue acertada o equivocada para después pasar a la parte de calculo  . | @ | Sistema |
 | **RQ-12**  | El sistema debe calcular automáticamente las ganancias o pérdidas de las apuestas basadas en las cuotas y resultados, y reflejar estos cambios en el saldo del usuario. | @ | Usuario |
