@@ -10,7 +10,7 @@
 | **RQ-08**  | Los usuarios deben poder configurar sus apuestas seleccionando el tipo de apuesta (ganador del partido, número de goles, etc.) y el monto a apostar. | @ | Usuario |
 | **RQ-09**  | El sistema debe solicitar confirmación de la apuesta antes de registrarla en el perfil del usuario. | @Usuario | Usuario |
 | **RQ-10**  | Las apuestas confirmadas deben quedar registradas en el perfil del usuario, permitiendo el seguimiento de su progreso. | @ | Usuario |
-| **RQ-11**  | La plataforma debe estar integrada con APIs de resultados deportivos para actualizar en tiempo real los eventos y las apuestas. | @ | Sistema |
+| **RQ-11**  | La plataforma debe mostrar o dejar evidenciar el resultado del partido para poder ser comprobada si la apuesta confirmada o pasa a estar de negada según su resu7ltado y lo apostado por el usuario . | @ | Sistema |
 | **RQ-12**  | El sistema debe calcular automáticamente las ganancias o pérdidas de las apuestas basadas en las cuotas y resultados, y reflejar estos cambios en el saldo del usuario. | @ | Usuario |
 | **RQ-13**  | Las cuotas de los eventos deportivos deben actualizarse en tiempo real según las probabilidades y factores externos. | @ | Sistema |
 | **RQ-14**  | Los usuarios deben poder visualizar un historial detallado de todas sus apuestas pasadas, incluyendo eventos, montos, cuotas y resultados. | @ | Usuario |
