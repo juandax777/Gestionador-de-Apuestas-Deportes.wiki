@@ -15,6 +15,6 @@
 | **RQ-13**  | Las cuotas de los eventos deportivos deben actualizarse en tiempo real según las probabilidades y factores externos. | @ | Sistema |
 | **RQ-14**  | Los usuarios deben poder visualizar un historial detallado de todas sus apuestas pasadas, incluyendo eventos, montos, cuotas y resultados. | @ | Usuario |
 | **RQ-15**  | La plataforma debe ofrecer estadísticas sobre equipos y eventos para ayudar a los usuarios a tomar decisiones informadas en sus futuras apuestas. | @ | Usuario |
-| **RQ-16**  | Todos los datos personales y financieros de los usuarios deben estar encriptados, tanto en tránsito como en reposo. | @ | Sistema |
+| **RQ-16**  | Todos los datos personales y financieros de los usuarios deben estar encriptados- | @ | Sistema |
 | **RQ-17**  | Implementar autenticación de dos factores (2FA) opcional para mejorar la seguridad de las cuentas de los usuarios. | @ | Usuario |
 | **RQ-18**  | El sistema debe contar con mecanismos para monitorear actividades sospechosas y notificar al usuario de cualquier acceso inusual. | @ | Sistema |
