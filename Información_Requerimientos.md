@@ -2,7 +2,7 @@
 |------------|-----------------|---------|-----------------------|
 | **RQ-01**  | El sistema debe permitir a los usuarios registrarse proporcionando nombre, correo electrónico y contraseña, garantizando que el correo electrónico sea único por usuario. | @ | Usuario |
 | **RQ-02**  | Los usuarios registrados deben poder iniciar sesión en la plataforma utilizando su correo electrónico y contraseña, con autenticación segura y cifrado de contraseñas. | @A | Usuario |
-| **RQ-03**  | El sistema debe permitir a los usuarios recuperar su contraseña en caso de olvido, utilizando su correo electrónico o autenticación de dos factores. | @ | Usuario |
+| **RQ-03**  | El sistema debe permitir a los usuarios recuperar su contraseña en caso de olvido, utilizando su correo electrónico . | @ | Usuario |
 | **RQ-04**  | Los usuarios deben poder ingresar saldo seleccionando un banco de una lista disponible e introduciendo el monto deseado. | @ | Usuario |
 | **RQ-05**  | Después de ingresar el monto, el sistema debe confirmar la transacción y actualizar el saldo en la cuenta del usuario. | @ | Usuario |
 | **RQ-06**  | Los usuarios deben tener acceso a un historial detallado de todas las transacciones de saldo realizadas. | @ | Usuario |
