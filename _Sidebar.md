@@ -5,5 +5,4 @@
 ---
 # Análisis
 1. [Requerimientos](./Información_Requerimientos)
-
-2.[Casos de uso ]()
+1. [Casos de uso ]()
