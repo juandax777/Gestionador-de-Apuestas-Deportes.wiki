@@ -8,6 +8,6 @@
 1. [Casos de uso ](casos-de-uso)
 ---
 # Diseño
-1. Diagrama casos de uso
+1. [Diagrama casos de uso](./Diagrama-casos-de-uso)
 1. Diagrama de Clases (UML)
 1. Diagrama de Componentes
