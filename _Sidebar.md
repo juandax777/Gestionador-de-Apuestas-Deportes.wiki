@@ -7,7 +7,7 @@
 1. [Requerimientos](./Información_Requerimientos)
 1. [Casos de uso ](casos-de-uso)
 ---
-#Diseños
-1.Diagrama casos de uso
-2.Diagrama de Clases (UML)
-3.Diagrama de Componentes
+# Diseño
+1. Diagrama casos de uso
+1. Diagrama de Clases (UML)
+1. Diagrama de Componentes
