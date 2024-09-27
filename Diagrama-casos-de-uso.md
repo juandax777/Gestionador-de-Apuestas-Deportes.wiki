@@ -1,4 +1,4 @@
 Diagrama casos de uso
-![Diagrama de Casos de Uso](https://github.com/tu_usuario/tu_repositorio/blob/main/imagenes/Diagrama%20casos%20de%20uso%20apuestas.png)
+![Diagrama casos de uso apuestas](https://github.com/user-attachments/assets/b1ba7c6d-d7d0-4063-b465-d0fb85b78355)
 
 
