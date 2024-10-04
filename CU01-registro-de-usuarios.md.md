@@ -1,5 +1,3 @@
-# CU01 - Registro de Usuarios
-
 **Prioridad:** Alta
 
 ## 1. Descripción
