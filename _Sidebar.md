@@ -10,7 +10,7 @@
 # Diseño
 1. [Diagrama casos de uso](./Diagrama-casos-de-uso)
 1. [Diagrama de Clases](./Diagrama-UML)
-1. [Diagrama de Componentes]
+1. [Diagrama de Componentes](./diagrama-de-componentes)
 
 
 ---
