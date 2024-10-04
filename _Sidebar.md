@@ -10,9 +10,9 @@
 # Diseño
 1. [Diagrama casos de uso](./Diagrama-casos-de-uso)
 1. [Diagrama de Clases](./Diagrama-UML)
-1. [Diagrama de Componentes](./Plan-de-Pruebas-Detallado)
+1. [Diagrama de Componentes]
 
 
 ---
 # Pruebas
-1. Plan de pruebas
+1. [Plan de pruebas](./Plan-de-Pruebas-Detallado)
