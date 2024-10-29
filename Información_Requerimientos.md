@@ -1,4 +1,4 @@
-.| **Código** | **Descripción** | **Rol** | **Usuario Funcional** |
+| **Código** | **Descripción** | **Rol** | **Usuario Funcional** |
 |------------|-----------------|---------|-----------------------|
 | **RQ-01**  | El sistema debe permitir a los usuarios registrarse proporcionando nombre, correo electrónico y contraseña, garantizando que el correo electrónico sea único por usuario. | @Administrador | Usuario |
 | **RQ-02**  | Los usuarios registrados deben poder iniciar sesión en la plataforma utilizando su correo electrónico y contraseña, con autenticación segura y cifrado de contraseñas. | @Administrador | Usuario |
