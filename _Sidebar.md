@@ -15,4 +15,4 @@
 
 ---
 # Pruebas
-1. [Plan de pruebas](./Plan-de-Pruebas-Detallado)
+1. [Informe Plan de pruebas](./Plan-de-Pruebas-Detallado)
